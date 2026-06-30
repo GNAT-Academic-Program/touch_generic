@@ -1,0 +1,8 @@
+name = "touch_generic"
+description = "GHAL generic touch controller interface"
+version = "0.1.0"
+licenses = "Apache-2.0"
+maintainers = ["Olivier Henley <olivier.henley@adacore.com>"]
+
+[build-switches]
+"*".runtime_checks = "none"

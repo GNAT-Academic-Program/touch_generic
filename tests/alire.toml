@@ -1,0 +1,13 @@
+name = "touch_generic_tests"
+description = "Tests for the built-in Alire test runner"
+version = "0.0.0-test"
+
+[[depends-on]]
+touch_generic = "*"
+
+[[pins]]
+touch_generic = { path = ".." }
+
+[build-profiles]
+touch_generic       = "validation"
+touch_generic_tests = "validation"
